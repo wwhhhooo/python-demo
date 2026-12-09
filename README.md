@@ -14,5 +14,7 @@ conda env create -f environment.yml
 ## 说明
 
 本项目用于练习 Git 基本操作：提交、分支、合并与远程推送。
+> 这次修改是在 GitHub 网页上完成的，用来练习 pull。
+
 
 
